@@ -1,0 +1,39 @@
+.container > div{
+    /* border: 1px solid black; */
+    padding: 20px;
+    text-align: center;
+
+}
+.container{
+    width: 70vw;
+    height: 60vh;
+    display: grid;
+    margin: 250px;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(8,1fr);
+    gap: 10px;
+}
+.a{
+    background-color: lightgreen;
+    grid-column: 1/4;
+}
+.b{
+    background-color: lightblue;
+    grid-column: 1/2;
+    grid-row: 2/7;
+}
+.c{
+    background-color: lightcoral;
+    grid-column: 2/4;
+    grid-row: 2/6;
+}
+.d{
+    background-color: lightgoldenrodyellow;
+    grid-column: 2/4;
+    grid-row:6/7 ;
+}
+.e{
+    background-color: lightgray;
+    grid-column: 1/4;
+    grid-row: 7/8;
+}
